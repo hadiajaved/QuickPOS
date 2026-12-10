@@ -21,6 +21,7 @@ require __DIR__ . '/includes/head.php';
 <?php require __DIR__ . '/includes/sections/pricing.php'; ?>
 <?php require __DIR__ . '/includes/sections/contact.php'; ?>
   </main>
+<?php require __DIR__ . '/includes/sections/footer.php'; ?>
   <script src="assets/js/main.js" defer></script>
 </body>
 </html>
