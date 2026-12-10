@@ -40,3 +40,5 @@ jobs:
           done
           exit $status
 
+      - name: Run contact-form tests
+        run: php tests/ContactValidationTest.php
