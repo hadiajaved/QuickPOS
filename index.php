@@ -11,6 +11,7 @@ require __DIR__ . '/includes/head.php';
   <a class="skip-link" href="#main">Skip to content</a>
 <?php require __DIR__ . '/includes/sections/header.php'; ?>
   <main id="main">
+<?php require __DIR__ . '/includes/sections/hero.php'; ?>
   </main>
   <script src="assets/js/main.js" defer></script>
 </body>
