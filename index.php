@@ -12,6 +12,7 @@ require __DIR__ . '/includes/head.php';
 <?php require __DIR__ . '/includes/sections/header.php'; ?>
   <main id="main">
 <?php require __DIR__ . '/includes/sections/hero.php'; ?>
+<?php require __DIR__ . '/includes/sections/features.php'; ?>
   </main>
   <script src="assets/js/main.js" defer></script>
 </body>
