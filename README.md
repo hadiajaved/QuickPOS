@@ -6,10 +6,10 @@ Built for the CS4002 *Fundamentals of Software Project Management* semester proj
 | | |
 |---|---|
 | **Group ID** | `<GROUP-ID>` |
-| **Member 1** | `<Full Name>` (`<Roll No>`), GitHub `@<username>` |
-| **Member 2** | `<Full Name>` (`<Roll No>`), GitHub `@<username>` |
-| **Jira project** | `<Jira project URL>` |
-| **Repository** | `<GitHub repository URL>` |
+| **Member 1** | Hadia Javed (22F-3354), GitHub [@hadiajaved](https://github.com/hadiajaved) |
+| **Member 2** | Khizra Khan (22F-3592), GitHub [@KhizraKhan725](https://github.com/KhizraKhan725) |
+| **Jira project** | https://medislot-clinic-9c.atlassian.net/jira/software/projects/QP/boards/34 |
+| **Repository** | https://github.com/hadiajaved/QuickPOS |
 
 ## Features
 
